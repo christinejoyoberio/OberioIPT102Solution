@@ -1,0 +1,8 @@
+﻿CREATE PROCEDURE [dbo].[DeleteSUBJECTS]
+    @Id INT
+AS
+BEGIN
+    DELETE FROM Subjects
+    WHERE Id = @Id;
+END
+GO
